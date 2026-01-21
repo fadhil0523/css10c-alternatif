@@ -1,0 +1,93 @@
+* {
+  font-family: "Lato", sans-serif;
+}
+body {
+  background: linear-gradient(to right, #a61473, #05f2f2);
+  height: 100vh;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  float: left;
+}
+.tagline {
+  margin-top: 20vh;
+  margin-left: 5vw;
+  font-size: 3rem;
+  color: white;
+  float: left;
+}
+.tagline-text {
+  margin-left: 5vw;
+  color: white;
+  margin-top: -1vh;
+}
+.btn-one {
+border-radius: 5px;
+padding: 1.5vh 3vw;
+border: none;
+margin-top: 5vh;
+}
+.right {
+  float: right;
+  margin-top: -25vh;
+  margin-right: 5vw;
+}
+.right img {
+  width: 35vw;
+  height: 60vh;
+  margin-top: -30vh;
+  margin-left: 50vw;
+}
+
+.sec-two {
+  margin-left: 5vw;
+  clear: both;
+}
+.text-two {
+  color: white;
+}
+.product {
+  display: flex;
+  gap: 3vw;
+  margin-top: -20vh ;
+}
+.p-one {
+  width: 20vw;
+  height: 25vh;
+  margin-top: 30vh;
+  margin-left: 5vw;
+}
+.p-two {
+  width: 20vw;
+  height: 26.5vh;
+  margin-top: 30vh;
+}
+.p-three {
+  width: 20vw;
+  height: 23.5vh;
+  margin-top: 30vh;
+}
+.p-four {
+  width: 20vw;
+  height: 23.5vh;
+  margin-top: 30vh;
+  margin-bottom: 20vh;
+}
+.p-one-desc{
+  margin-top: 55vh;
+  margin-left: -23vw;
+
+}
+.quantity{
+  text-decoration: line-through;
+  margin-left: 1vw;
+}
+.p-one-desc button{
+  color: white;
+  background-color: rgb(111, 7, 61);
+  border-radius: 5px;
+  border: none;
+  padding: 1vh 2vw;
+  margin-left: 1vw;
+}
